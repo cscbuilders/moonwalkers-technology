@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /screenshots-review/
+
+Sitemap: https://cscbuilders.github.io/moonwalkers-technology/sitemap.xml
