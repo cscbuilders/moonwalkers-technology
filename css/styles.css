@@ -163,3 +163,22 @@ footer a{color:var(--silver)}
   section{padding:5rem 0}
   .steps{grid-template-columns:repeat(4,1fr)}
 }
+
+/* Back to Moonwalkers link (added for moonwalkerstech.com/services/) */
+.back-link{margin-left:auto;font-size:.9rem;color:var(--silver);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;white-space:nowrap}
+.back-link:hover{color:var(--neon);border-color:var(--neon)}
+@media (min-width:960px){.nav > nav{margin-left:auto}.back-link{margin-left:1rem}}
+@media (max-width:420px){.back-link{font-size:.8rem;padding:.4rem .65rem}.brand span{font-size:1rem}}
+
+/* App Store availability + back link fixes */
+.status-live{color:#8dffc4;border-color:rgba(141,255,196,.5)}
+.appstore-cta{margin:.2rem 0 0}
+.btn-appstore{background:#000;color:#fff;border:1px solid rgba(255,255,255,.55);border-radius:12px;padding:.55rem 1.1rem .55rem .95rem;gap:.6rem;text-align:left;line-height:1.05}
+.btn-appstore:hover{color:#fff;border-color:var(--neon);box-shadow:0 0 22px rgba(62,230,255,.3)}
+.btn-appstore svg{width:24px;height:24px}
+.btn-appstore small{display:block;font-size:.66rem;font-weight:500;letter-spacing:.02em}
+.btn-appstore span{font-size:1.15rem;font-weight:700}
+@media (max-width:520px){
+  .brand span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .back-link{font-size:.82rem;padding:.42rem .7rem}
+}
